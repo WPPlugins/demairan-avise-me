@@ -1,0 +1,13 @@
+/* Avise-me (Demairan): o formulário herda só a fonte do tema. As cores são próprias (#207), as mesmas da vitrine da
+   Nuvemshop (apps/avise-me/vitrine/src/AviseMe.tsx), para continuar legível em tema escuro; a cor do botão vem do painel. O campo é
+   pelo id, que ganha das regras de input dos temas. */
+.demairan-avise-me[hidden] { display: none; }
+.demairan-avise-me { margin: 1em 0; }
+.demairan-avise-me__form { display: flex; flex-direction: column; gap: 0.5em; padding: 1em; border-radius: 8px; background: #f6f6f6; color: #101418; }
+.demairan-avise-me__titulo { font-weight: 600; color: #101418; }
+#demairan-avise-me-contato { width: 100%; box-sizing: border-box; min-height: 44px; padding: 0.65em 0.75em; font: inherit; color: #101418; background: #fff; border: 1px solid #7d828b; border-radius: 4px; opacity: 1; }
+#demairan-avise-me-contato::placeholder { color: #5f646c; opacity: 1; }
+.demairan-avise-me__botao { border: 0; border-radius: 6px; padding: 0.75em 1em; font-weight: 600; cursor: pointer; }
+.demairan-avise-me__botao:disabled { cursor: default; }
+.demairan-avise-me__status { margin: 0; font-size: 0.9em; color: #101418; }
+.demairan-avise-me__status:empty { display: none; }
